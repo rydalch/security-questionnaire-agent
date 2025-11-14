@@ -1,0 +1,12 @@
+Category,Question,Response,Comment
+Information Security Policy,Does your organization maintain an information security policy?,,
+Access Control,Are user access rights reviewed on a regular basis?,,
+Incident Management,Does your organization have an incident management process?,,
+Network Security,Is network traffic monitored for unauthorized activity?,,
+Data Security,Are sensitive data assets encrypted at rest and in transit?,,
+Operational Resilience,Do you have a documented business continuity plan?,,
+Regulatory Compliance,Is your organization subject to regulatory compliance standards?,,
+Physical Security,Are physical access controls implemented at all facilities?,,
+Vendor Management,Do you perform due diligence on all critical third-party vendors?,,
+Privacy,Is there a privacy policy covering personal data processing?,,
+

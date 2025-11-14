@@ -1,0 +1,28 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# Python Virtual Environment
+venv/
+*.venv/
+
+# Environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and OS-specific files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated files from your scripts
+*_answered.csv
+*_answered.xlsx
+output.log
+
+# Generated knowledge base text files
+# The user should generate this themselves from their own source docs.
+searchable_environment/
